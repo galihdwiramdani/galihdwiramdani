@@ -61,11 +61,3 @@
 ![Linux](https://img.shields.io/badge/Ubuntu_Linux-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square)
-
----
-
-### 📊 GitHub Stats *(Opsional)*
-<div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=galihdwiramdani&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=galihdwiramdani&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
